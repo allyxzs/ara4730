@@ -1,0 +1,33 @@
+{
+ "n": 4730,
+ "name": "Stage Lighting Planner",
+ "function": "Local stage lighting planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#bd93f9",
+ "layout": "apron",
+ "port": 47300,
+ "defaults": [
+  32.0,
+  8.0,
+  1.0,
+  7.0
+ ],
+ "result": [
+  24.0,
+  3.43,
+  15.0,
+  25.0
+ ],
+ "inputs": [
+  "Planned lighting cues",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M38 20 h44 l-8 26 H46 Z\" fill=\"none\" stroke=\"#bd93f9\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M50 46 L30 100 M70 46 L90 100 M60 46 v54\" stroke=\"#bd93f9\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
